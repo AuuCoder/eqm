@@ -234,4 +234,3 @@ pub struct SetTarget<'info> {
     )]
     pub config: Account<'info, EquiumConfig>,
 }
-
